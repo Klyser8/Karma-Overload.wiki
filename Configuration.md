@@ -84,3 +84,6 @@ Worlds:
   - world_the_end
 ```
 </details>
+
+### Language
+This section of the configuration simply allows you to change the plugin's language. The languages supported are the ones written in the comment above this section.
