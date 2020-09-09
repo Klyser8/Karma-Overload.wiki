@@ -1,5 +1,3 @@
-
-### Karma Overload's Config.yml
 Below is the default config.yml. In case something goes wrong with your configuration file, you can copy and paste the default config provided below into your config file.
 
 <details>
@@ -86,4 +84,7 @@ Worlds:
 </details>
 
 ### Language
-This section of the configuration simply allows you to change the plugin's language. The languages supported are the ones written in the comment above this section.
+This section of the configuration allows you to change the plugin's language. The languages supported are the ones written in the comment above this section.
+
+## Debug Level
+This section of the configuration dictates the debugging level of the plugin. This should be left untouched generally, and is used only when debugging the plugin in case something goes wrong.
