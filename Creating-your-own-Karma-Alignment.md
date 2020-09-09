@@ -33,6 +33,7 @@ Thresholds:
 
 We will need at least this information written like that, so that Karma Overload recognizes the file as an Alignment.
 
-|lOLLIS|
-
-
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
