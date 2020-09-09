@@ -47,7 +47,7 @@ We will need at least this information written like that, so that Karma Overload
 Here you can read what each YAML key is used for:
 - **Name**: Defines the alignment's name
 - **Color**: Defines the alignment's color
-- **Kill **Penalty: Defines how much Karma a player will gain/loser upon killing someone of this alignment
+- **Kill Penalty**: Defines how much Karma a player will gain/loser upon killing someone of this alignment
 - **Thresholds-Low**: The lowest a player's Karma should be to gain this alignment.
 - **Thresholds-High**: The highest a player's Karma needs should be to gain this alignment
 - **Karma Gain Repeat Multiplier**: The amount to multiply gained Karma if it is of the same source as the previous Karma gains have been.
