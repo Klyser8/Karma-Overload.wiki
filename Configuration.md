@@ -138,9 +138,9 @@ The amount of particles playing is equal to the Karma lost x 2.
 Whether commands should play a clicking sound to the player when used.
 
 ### Karma Soft Cap
-Whether Alignment's Karma limits should soft cap or hard cap.
-If a player gains/loses Karma exceeding their Karma limit when this is set to true, they will gain/lose that Karma amount, but their Karma won't change anymore after that as it reached its limit.
-If a player gains/loses Karma exceeding their Karma limit when this is set to false, they won't be able to gain/lose it.
+Whether an Alignment's Karma limits should soft cap or hard cap.
+When this is set to true, if a player gains/loses Karma exceeding their Karma limit they will gain/lose that Karma amount, but their Karma won't change anymore after that as its limit has been surpassed.
+When this is set to false, if a player is meant to gain/lose Karma that would exceed their Karma limit their Karma will remain unchanged as its limit cannot be surpassed.
 
 ### Enabled GameModes
 What Game-Modes players should be able to gain/lose Karma & be affected by Karma Effects.
