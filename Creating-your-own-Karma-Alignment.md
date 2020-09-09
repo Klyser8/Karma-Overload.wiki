@@ -8,7 +8,7 @@ To make a new alignment, you will need to go into the alignments folder (situate
 **In this tutorial the alignment file will be called good.yml, while the alignment itself will be "Good"**
 You can pick any name you like, as this is just an example.
 
-After having created the alignment file, there's lots left to do in order for Karma Overload to recognize it as a working alignment. In the file you will need to write the alignment's name, color, thresholds (High and low), the alignment's Karma limit, the amount of Karma a player loses/gains by killing someone of that alignment, and that alignment's Karma gain/loss repeat multipliers. We will go over what each of these do and how they work below.
+After having created the alignment file, there's lots left to do in order for Karma Overload to recognize it as a working alignment. In the file you will need to write the alignment's name, color, thresholds (high and low), the alignment's Karma limit, the amount of Karma a player loses/gains by killing someone of that alignment, and that alignment's Karma gain/loss repeat multipliers. We will go over what each of these do and how they work below.
 
 ## Setting up the alignment
 
