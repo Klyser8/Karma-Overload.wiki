@@ -36,11 +36,19 @@ We will need at least this information written like that, so that Karma Overload
 | YAML Key  | Accepted Value |
 | ------------- | ------------- |
 | Name  | Anything, as long as it is between quotes  |
-| Color  | Either a color code (&c) or a hex color code (#ffffff)  |
+| Color  | Either a color code (&c) or a hex color code (#f0f0f0)  |
 | Kill Penalty  | Any decimal number  |
 | Thresholds-Low  | Any integer - must be lower than Thresholds-High  |
 | Thresholds-High  | Any integer - must be higher than Thresholds-Low  |
 | Karma Gain Repeat Multiplier  | Any positive decimal number  |
-| Karma Loss Repeat Multiplier  | Any positive decimal Number  | 
+| Karma Loss Repeat Multiplier  | Any positive decimal number  | 
 | Karma Limit-Amount  | Any positive decimal number  |
+
+Here you can read what each YAML key is used for:
+- Name: Defines the alignment's name
+- Color: Defines the alignment's color
+- Kill Penalty: Defines how much Karma a player will gain/loser upon killing someone of this alignment
+- Thresholds-Low: The lowest a player's Karma should be to gain this alignment.
+- Thresholds-High: The highest a player's Karma needs should be to gain this alignment
+- Karma Gain Repeat Multiplier: How much a 
 
