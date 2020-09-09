@@ -33,7 +33,8 @@ Thresholds:
 
 We will need at least this information written like that, so that Karma Overload recognizes the file as an Alignment.
 
-| First Header  | Second Header |
+| YAML Key  | Accepted Value |
 | ------------- | ------------- |
+| Name  | Anything, as long as it is between quotes  |
 | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+
