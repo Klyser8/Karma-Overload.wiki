@@ -3,7 +3,7 @@ However, in case you want to have your own alignments, you can delete the existi
 
 ## Creating the alignment.yml
 
-To make a new alignment, you will need to go into the alignments folder (Situated in the plugin's data folder) and create a new <alignment_name>.yml file. 
+To make a new alignment, you will need to go into the alignments folder (situated in the plugin's data folder) and create a new <alignment_name>.yml file. 
 
 **In this tutorial the alignment file will be called good.yml, while the alignment itself will be "Good"**
 You can pick any name you like, as this is just an example.
