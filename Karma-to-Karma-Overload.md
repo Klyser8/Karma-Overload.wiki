@@ -1,4 +1,4 @@
-If you have been using [Karma](https://www.spigotmc.org/resources/☯-karma-☯-1-8-1-15-burdens-blessings.71156/) and want to upgrade to Karma Overload, you should follow the below steps in order to avoid any issues.
+If you have been using [Karma](https://www.spigotmc.org/resources/☯-karma-☯-1-8-1-15-burdens-blessings.71156/) and want to upgrade to Karma Overload, you should follow the steps below in order to avoid any issues.
 
 1. Shut down your server
 2. Delete Karma-<version>.jar from your plugins folder
