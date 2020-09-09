@@ -18,7 +18,16 @@ After having created the alignment.yml, there is sections which you have to inse
   <summary>Example</summary>
 
 ```YAML
-LOLLIS
+Name: "name"
+Color: "&?"
+Kill Penalty: <amount>
+Karma Gain Repeat Multiplier: <multiplier>
+Karma Loss Repeat Multiplier: <multiplier>
+Karma Limit:
+  Amount: <amount>
+Thresholds:
+  Low: <amount>
+  High: <amount>
 ```
 </details>
 
