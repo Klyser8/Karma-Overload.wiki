@@ -1,4 +1,4 @@
-![Banner](https://i.ibb.co/C6HhN7p/karma-overload-banner-faded.png)
+![Banner](https://i.ibb.co/D5dypty/karma-overload-banner.png)
 
 ----
 
