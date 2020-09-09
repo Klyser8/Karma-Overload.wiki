@@ -1,7 +1,9 @@
 
 ### Karma Overload's Config.yml
 
-```YAML
+
+- <details><summary>Example</summary>
+    <pre>```YAML
 ### AVAILABLE LANGUAGES - English, Spanish, Italian, Russian, Vietnamese, Simplified Chinese, French, Dutch.
 Language: English
 
@@ -77,4 +79,5 @@ Enabled World List: true
 Worlds:
   - world
   - world_nether
-  - world_the_end```
+  - world_the_end```</pre>
+   </details>
