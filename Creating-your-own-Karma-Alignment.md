@@ -15,7 +15,7 @@ After having created the alignment file, there's lots left to do in order for Ka
 After having created the alignment.yml, there is sections which you have to insert in the file in order for Karma Overload to create your new alignment.
 
 <details>
-  <summary>Example</summary>
+  <summary>First Section</summary>
 
 ```YAML
 Name: "name"
@@ -30,5 +30,9 @@ Thresholds:
   High: <amount>
 ```
 </details>
+
+We will need at least this information written like that, so that Karma Overload recognizes the file as an Alignment.
+
+|lOLLIS|
 
 
