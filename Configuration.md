@@ -83,8 +83,10 @@ Worlds:
 ```
 </details>
 
+***
+
 ### Language
 This section of the configuration allows you to change the plugin's language. The languages supported are the ones written in the comment above this section.
 
-## Debug Level
+### Debug Level
 This section of the configuration dictates the debugging level of the plugin. This should be left untouched generally, and is used only when debugging the plugin in case something goes wrong.
