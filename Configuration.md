@@ -88,7 +88,7 @@ Worlds:
 ## General Configuration
 
 ### Language
-This section of the configuration allows you to change the plugin's language. 
+Allows you to change the plugin's language. 
 The languages supported are the ones written in the comment above this section.
 
 ### Debug Level
