@@ -90,3 +90,21 @@ This section of the configuration allows you to change the plugin's language. Th
 
 ### Debug Level
 This section of the configuration dictates the debugging level of the plugin. This should be left untouched generally, and is used only when debugging the plugin in case something goes wrong.
+
+### Autosave Interval
+This section of the configuration is where you can change how often the plugin should save data automatically.
+It is recommended to keep this value above 60, as saving more often than once a minute might result in lag.
+
+### Storage Type
+This section of the configuration lets you decide how you want to store the plugin's player data. 
+Setting this to 1 will store data in JSON files, creating a file named after a player's UUID to store their information.
+Setting this to 2 will store data in an existing MySQL database. Continue below for more information about this.
+
+### Database
+This section of the configuration is where you provide Karma Overload with your database's information.
+You will need to write the following:
+- Your database's name
+- Your Host
+- Your Host's port
+- The username Karma Overload will access the database with
+- The password for the username provided above
