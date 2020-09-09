@@ -88,22 +88,24 @@ Worlds:
 ## General Configuration
 
 ### Language
-This section of the configuration allows you to change the plugin's language. The languages supported are the ones written in the comment above this section.
+This section of the configuration allows you to change the plugin's language. 
+The languages supported are the ones written in the comment above this section.
 
 ### Debug Level
-This section of the configuration dictates the debugging level of the plugin. This should be left untouched generally, and is used only when debugging the plugin in case something goes wrong.
+Where you choose the debugging level of the plugin. 
+This should be left untouched generally, and is used only when debugging the plugin in case something goes wrong.
 
 ### Autosave Interval
-This section of the configuration is where you can change how often the plugin should save data automatically.
+Where you can change how often the plugin should save data automatically.
 It is recommended to keep this value above 60, as saving more often than once a minute might result in lag.
 
 ### Storage Type
-This section of the configuration lets you decide how you want to store the plugin's player data. 
+Where you decide how you want to store the plugin's player data. 
 Setting this to 1 will store data in JSON files, creating a file named after a player's UUID to store their information.
 Setting this to 2 will store data in an existing MySQL database. Continue below for more information about this.
 
 ### Database
-This section of the configuration is where you provide Karma Overload with your database's information.
+Where you provide Karma Overload with your database information.
 You will need to write the following:
 - Your database's name
 - Your Host
@@ -112,3 +114,28 @@ You will need to write the following:
 - The password for the username provided above
 
 ## Karma Preferences
+### Starting Score
+What the default Karma Score a player starts from should be.
+This change will also affect commands such as /karma clear & /karma reset <player>
+
+### Karma History Size
+How many entries a player's Karma History should store at a time.
+Lower numbers will result in higher performance.
+
+### Karma Limit Reset Interval
+How often the server's Karma Limit should reset (In seconds).
+Player's Karma Limit is stored individually, it being the number provided in their alignment's YAML file.
+
+### Karma Gain Particle
+What particles should play when a player gains Karma from any source. 
+The amount of particles playing is equal to the Karma gained x 2.
+
+### Karma Loss Particle
+What particles should play when a player loses Karma from any source.
+The amount of particles playing is equal to the Karma lost x 2.
+
+### Command Sound
+Whether commands should play a clicking sound to the player when used.
+
+### Karma Soft Cap
+Whether Alignment's Karma limits should soft cap or hard cap.
