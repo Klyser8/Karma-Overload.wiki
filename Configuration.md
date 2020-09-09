@@ -1,4 +1,4 @@
-`### AVAILABLE LANGUAGES - English, Spanish, Italian, Russian, Vietnamese, Simplified Chinese, French, Dutch.
+```### AVAILABLE LANGUAGES - English, Spanish, Italian, Russian, Vietnamese, Simplified Chinese, French, Dutch.
 Language: English
 
 #Level of debugging:
@@ -73,4 +73,4 @@ Enabled World List: true
 Worlds:
   - world
   - world_nether
-  - world_the_end`
+  - world_the_end```
