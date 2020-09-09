@@ -18,16 +18,16 @@ After having created the alignment.yml, there is sections which you have to inse
   <summary>First Section</summary>
 
 ```YAML
-#--> YAML key | Name: "name"
+Name: "name"
 Color: "&?"
 Kill Penalty: <amount>
+Thresholds:
+  Low: <amount>
+  High: <amount>
 Karma Gain Repeat Multiplier: <multiplier>
 Karma Loss Repeat Multiplier: <multiplier>
 Karma Limit:
   Amount: <amount>
-Thresholds:
-  Low: <amount>
-  High: <amount>
 ```
 </details>
 
@@ -36,5 +36,11 @@ We will need at least this information written like that, so that Karma Overload
 | YAML Key  | Accepted Value |
 | ------------- | ------------- |
 | Name  | Anything, as long as it is between quotes  |
-| Content Cell  | Content Cell  |
+| Color  | Either a color code (&c) or a hex color code (#ffffff)  |
+| Kill Penalty  | Any decimal number  |
+| Thresholds-Low  | Any integer - must be lower than Thresholds-High  |
+| Thresholds-High  | Any integer - must be higher than Thresholds-Low  |
+| Karma Gain Repeat Multiplier  | Any positive decimal number  |
+| Karma Loss Repeat Multiplier  | Any positive decimal Number  | 
+| Karma Limit-Amount  | Any positive decimal number  |
 
