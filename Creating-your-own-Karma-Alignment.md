@@ -12,6 +12,14 @@ After having created the alignment file, there's lots left to do in order for Ka
 
 ## Setting up the alignment
 
-After having created the alignment.yml
+After having created the alignment.yml, there is sections which you have to insert in the file in order for Karma Overload to create your new alignment.
+
+<details>
+  <summary>Example</summary>
+
+```YAML
+LOLLIS
+```
+</details>
 
 
