@@ -123,7 +123,7 @@ How many entries a player's Karma History should store at a time.
 Lower numbers will result in higher performance.
 
 ### Karma Limit Reset Interval
-How often the server's Karma Limit should reset (In seconds).
+How often the server's Karma Limit should reset (in seconds).
 Player's Karma Limit is stored individually, it being the number provided in their alignment's YAML file.
 
 ### Karma Gain Particle
