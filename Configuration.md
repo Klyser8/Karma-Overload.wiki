@@ -139,3 +139,16 @@ Whether commands should play a clicking sound to the player when used.
 
 ### Karma Soft Cap
 Whether Alignment's Karma limits should soft cap or hard cap.
+If a player gains/loses Karma exceeding their Karma limit when this is set to true, they will gain/lose that Karma amount, but their Karma won't change anymore after that as it reached its limit.
+If a player gains/loses Karma exceeding their Karma limit when this is set to false, they won't be able to gain/lose it.
+
+### Enabled GameModes
+What Game-Modes players should be able to gain/lose Karma & be affected by Karma Effects.
+
+### Enabled World List
+How the world list found in the config.yml should be interpreted.
+Setting this to true will enable Karma for the worlds in the list.
+Setting this to false will disable Karma for the worlds in the list.
+
+### Worlds
+The list of worlds where Karma should be enabled/disabled.
