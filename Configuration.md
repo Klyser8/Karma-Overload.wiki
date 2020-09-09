@@ -3,7 +3,8 @@
 
 
 - <details><summary>Example</summary>
-    <pre>```YAML
+    <pre>
+```YAML
 ### AVAILABLE LANGUAGES - English, Spanish, Italian, Russian, Vietnamese, Simplified Chinese, French, Dutch.
 Language: English
 
