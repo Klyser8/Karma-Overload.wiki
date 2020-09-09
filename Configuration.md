@@ -1,9 +1,9 @@
 
 ### Karma Overload's Config.yml
-
+Below is the default config.yml. In case something goes wrong with your configuration file, you can copy and paste the default config provided below into your config file.
 
 <details>
-  <summary>Example</summary>
+  <summary>Config.yml</summary>
 
 ```YAML
 ### AVAILABLE LANGUAGES - English, Spanish, Italian, Russian, Vietnamese, Simplified Chinese, French, Dutch.
