@@ -18,7 +18,7 @@ After having created the alignment.yml, there is sections which you have to inse
   <summary>First Section</summary>
 
 ```YAML
-Name: "name"
+#--> YAML key | Name: "name"
 Color: "&?"
 Kill Penalty: <amount>
 Karma Gain Repeat Multiplier: <multiplier>
@@ -31,7 +31,7 @@ Thresholds:
 ```
 </details>
 
-We will need at least this information written like that, so that Karma Overload recognizes the file as an Alignment.
+We will need at least this information written like that, so that Karma Overload recognizes the file as an Alignment. Below is a table showing what to write for each key.
 
 | YAML Key  | Accepted Value |
 | ------------- | ------------- |
