@@ -113,6 +113,19 @@ Effects:
 This is the section in an alignment file which's purpose is to define what commands should be ran once a player reaches this alignment.
 The commands will be ran by the console, and support a **_%player%_** placeholder.
 
+**The commands should be written without a slash (/) in order to work!**
+
+<details>
+  <summary>Example Second/Third section</summary>
+
+```YAML
+Commands:
+  - "<command>"
+  - "<command>"
+  [...]
+```
+<details>
+
 ## Finished Alignment file
 
 ```YAML
