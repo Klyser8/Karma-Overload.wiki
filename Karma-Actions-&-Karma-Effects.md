@@ -62,3 +62,7 @@ Some Karma Actions use values that are unique and used just for that action spec
 | ------------- | ------------- | ------------- |
 | interval  | How often the action should triggered (In seconds) | PASSIVE |
 | babiesEnabled  | Whether feeding babies will trigger the FEEDING action | FEEDING |
+
+## Karma Effects
+
+
