@@ -73,7 +73,7 @@ Karma Limit:
 
 ## Karma Actions & Karma Effects
 The next thing an alignment file needs is the list of present Karma Actions & Effects for the alignment.
-Karma Actions are necessary in order for players of this alignment to gain Karma through gameplay. There is 17 Karma Actions and 7 Karma Effects available in Karma Overload 1.0.0.
+Karma Actions are necessary in order for players of this alignment to gain/lose Karma through gameplay. There is 17 Karma Actions and 7 Karma Effects available in Karma Overload 1.0.0.
 
 <details>
   <summary>Second/Third section</summary>
