@@ -49,11 +49,12 @@ An example of a complete Karma Action to be written in alignment file is as foll
 
 | Value name  | Accepted value |
 | ------------- | ------------- |
-| chance  | The decimal probability for the action to be read by Karma Overload  |
+| chance  | The decimal probability for the action to be triggered  |
 | amount  | The amount of Karma to be gained/lost from performing this action  |
-| permission  | The permission required for the action to be read by Karma Overload  |
-| sound  | The sound to be played when the action is read by Karma Overload  |
+| permission  | The permission required for the action to be triggered  |
+| sound  | The sound to play when the action is triggered  |
 
 | Unique Value Name | Accepted value | Action using it | 
 | ------------- | ------------- | ------------- |
-| interval  | How often the action should be read (In seconds). | PASSIVE |
+| interval  | How often the action should triggered (In seconds) | PASSIVE |
+| babiesEnabled  | Whether feeding babies will trigger the FEEDING action | FEEDING |
