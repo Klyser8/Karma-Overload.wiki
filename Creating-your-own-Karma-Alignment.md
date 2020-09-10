@@ -116,7 +116,7 @@ The commands will be ran by the console, and support a **_%player%_** placeholde
 **The commands should be written without a slash (/) in order to work!**
 
 <details>
-  <summary>Example Second/Third section</summary>
+  <summary>Last Section</summary>
 
 ```YAML
 Commands:
