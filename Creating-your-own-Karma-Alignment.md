@@ -79,9 +79,18 @@ Karma Actions are necessary in order for players of this alignment to gain Karma
 
 After having done what's written above, the next step is writing in a Karma Actions section.
 
+<details>
+  <summary>Second/Third section</summary>
+
 ```YAML
 Actions:
   <ACTION_NAME>: <values..>
   <ACTION_NAME>: <values..>
   [...]
+
+Effects:
+  <EFFECT_NAME>: <values..>
+  <EFFECT_NAME>: <values..>
+  [...]
 ```
+</details>
