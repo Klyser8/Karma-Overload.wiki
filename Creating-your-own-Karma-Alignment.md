@@ -125,6 +125,17 @@ Commands:
   [...]
 ```
 <details>
+It's important for the commands to be in between quotation marks, and preceded by a dash (-) symbol.
+
+<details>
+  <summary>Example Last Section</summary>
+
+```YAML
+Commands:
+  - "say %player% is good"
+  - "effect give %player% regeneration 30 2"
+```
+<details>
 
 ## Finished Alignment file
 
