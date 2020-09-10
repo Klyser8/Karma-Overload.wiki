@@ -39,3 +39,9 @@ Here you can read what each Karma Action consists of:
 - **Messaging**: The player gains/loses Karma by sending a message containing specific words
 - **Advancement**: The player gains/loses Karma by completing advancements
 
+When adding a value to a Karma action, it should always follow this format: `<value name> = <value>.`
+When a Karma Action has multiple values
+
+| Karma Action  | Accepted Values |
+| ------------- | ------------- |
+| Passive  | Chance, amount, interval, permission, sound  |
