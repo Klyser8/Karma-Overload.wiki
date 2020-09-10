@@ -127,6 +127,7 @@ Commands:
 <details>
 
 It's important for the commands to be in between quotation marks, and preceded by a dash (-) symbol.
+
 <details>
   <summary>Example Last Section</summary>
 
