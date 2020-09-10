@@ -15,10 +15,10 @@ In Karma Overload 1.0.0, there is 17 Karma Actions that are available.
 | Taming  | chance, amount, permission, sound  |
 | Feeding  | chance, amount, permission, sound  |
 | Server Voting  | chance, amount, permission, sound  |
-| Eating  | Material, chance, amount, permission, sound  |
-| Block Placing  | Material, chance, amount, permission, sound  |
-| Block Breaking  | Material, chance, amount, permission, sound  |
-| Messaging  | Message, chance, amount, permission, sound  |
+| Eating  | List of Materials, each with: chance, amount, permission, sound  |
+| Block Placing  | List of Materials, each with: chance, amount, permission, sound  |
+| Block Breaking  | List of Materials, each with: chance, amount, permission, sound  |
+| Messaging  | List of Materials, each with: chance, amount, permission, sound  |
 | Advancement  | Advancement location, chance, amount, permission, sound  |
 
 Here you can read what each Karma Action consists of:
@@ -38,3 +38,4 @@ Here you can read what each Karma Action consists of:
 - **Block Breaking**: The player gains/loses Karma by breaking a block
 - **Messaging**: The player gains/loses Karma by sending a message containing specific words
 - **Advancement**: The player gains/loses Karma by completing advancements
+
