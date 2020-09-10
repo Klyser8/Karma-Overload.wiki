@@ -1,25 +1,26 @@
 A Karma Action is a player driven action which will lead to changes to their Karma Score (And subsequently, their Karma Alignment).
-In Karma Overload 1.0.0, there is 17 Karma Actions that are available.
+In Karma Overload 1.0.0, there is 17 Karma Actions that are available. 
+These are case sensitive, if you don't type them like they are written in the table you may encounter issues.
 
 
 | Karma Action  | Accepted Values |
 | ------------- | ------------- |
-| Passive  | Chance, amount, interval, permission, sound  |
-| Friendly Mob Killing  | chance, amount, permission, sound  |
-| Passive Mob Killing  | chance, amount, permission, sound  |
-| Hostile Mob Killing  | chance, amount, permission, sound  |
-| Player Hitting  | chance, amount, permission, sound  |
-| Friendly Mob Hitting  | chance, amount, permission, sound  |
-| Trading  | chance, amount, permission, sound  |
-| Bartering  | chance, amount, permission, sound  |
-| Taming  | chance, amount, permission, sound  |
-| Feeding  | chance, amount, permission, sound  |
-| Server Voting  | chance, amount, permission, sound  |
-| Eating  | List of Materials, each with: chance, amount, permission, sound  |
-| Block Placing  | List of Materials, each with: chance, amount, permission, sound  |
-| Block Breaking  | List of Materials, each with: chance, amount, permission, sound  |
-| Messaging  | List of Materials, each with: chance, amount, permission, sound  |
-| Advancement  | Advancement location, chance, amount, permission, sound  |
+| PASSIVE  | Chance, amount, interval, permission, sound  |
+| FRIENDLY_MOB_KILLING  | chance, amount, permission, sound  |
+| PASSIVE_MOB_KILLING  | chance, amount, permission, sound  |
+| HOSTILE_MOB_KILLING  | chance, amount, permission, sound  |
+| PLAYER_HITTING  | chance, amount, permission, sound  |
+| FRIENDLY_MOB_HITTING  | chance, amount, permission, sound  |
+| TRADING  | chance, amount, permission, sound  |
+| BARTERING  | chance, amount, permission, sound  |
+| TAMING  | chance, amount, permission, sound  |
+| FEEDING  | chance, amount, permission, sound  |
+| SERVER_VOTING  | chance, amount, permission, sound  |
+| EATING  | List of Materials, each with: chance, amount, permission, sound  |
+| BLOCK_PLACING  | List of Materials, each with: chance, amount, permission, sound  |
+| BLOCK_BREAKING  | List of Materials, each with: chance, amount, permission, sound  |
+| MESSAGING  | List of Materials, each with: chance, amount, permission, sound  |
+| ADVANCEMENT  | Advancement location, chance, amount, permission, sound  |
 
 Here you can read what each Karma Action consists of:
 - **Passive**: The player gains/loses Karma just by playing in the server 
@@ -40,7 +41,8 @@ Here you can read what each Karma Action consists of:
 - **Advancement**: The player gains/loses Karma by completing advancements
 
 When adding a value to a Karma action, it should always follow this format: `<value name> = <value>.`
-When a Karma Action has multiple values
+When a Karma Action requires multiple values (Which most of them do), each value should be split with a `;`. 
+An example of a complete Karma Action to be written in alignment file is as follows: `PASSIVE: chance = 1.0; 
 
 | Karma Action  | Accepted Values |
 | ------------- | ------------- |
