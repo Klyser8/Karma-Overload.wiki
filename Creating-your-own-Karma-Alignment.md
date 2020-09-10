@@ -75,10 +75,6 @@ Karma Limit:
 The next thing an alignment file needs is the list of present Karma Actions & Effects for the alignment.
 Karma Actions are necessary in order for players of this alignment to gain Karma through gameplay. There is 17 Karma Actions and 7 Karma Effects in Karma Overload 1.0.0.
 
-### Karma Actions
-
-After having done what's written above, the next step is writing in a Karma Actions section.
-
 <details>
   <summary>Second/Third section</summary>
 
@@ -92,5 +88,22 @@ Effects:
   <EFFECT_NAME>: <values..>
   <EFFECT_NAME>: <values..>
   [...]
+```
+</details>
+
+You can find a list of all possible Karma Actions to include in your alignment.yml here, and a list of all Karma Effects here.
+
+<details>
+  <summary>Example Second/Third section</summary>
+
+```YAML
+Actions:
+  PASSIVE: chance = 1.0; amount = 5.0; interval = 600; permission = karma.action.passive
+  PLAYER_HITTING: chance = 1.0; amount = -2.0; permission = karma.action.hitting.player
+  TRADING: chance = 1.0; amount = 3.0; permission = karma.action.trading
+
+Effects:
+  EXP_MULTIPLIER: chance = 1.0; mult = 1.1; permission = karma.effect.exp_mult; sound = entity.experience_orb.pickup(1.0, 2.0)
+  LOOT_GENERATION: chance = 0.5; mult = 1.25; permission = karma.effect.loot; sound = block.note_block.bell(1.0, 1.0)
 ```
 </details>
