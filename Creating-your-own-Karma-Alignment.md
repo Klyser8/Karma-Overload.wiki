@@ -70,3 +70,18 @@ Karma Limit:
   Amount: 500.0
 ```
 </details>
+
+## Karma Actions & Karma Effects
+The next thing an alignment file needs is the list of present Karma Actions & Effects for the alignment.
+Karma Actions are necessary in order for players of this alignment to gain Karma through gameplay. There is 17 Karma Actions and 7 Karma Effects in Karma Overload 1.0.0.
+
+### Karma Actions
+
+After having done what's written above, the next step is writing in a Karma Actions section.
+
+```YAML
+Actions:
+  <ACTION_NAME>: <values..>
+  <ACTION_NAME>: <values..>
+  [...]
+```
