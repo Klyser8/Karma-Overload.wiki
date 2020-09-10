@@ -55,5 +55,5 @@ An example of a complete Karma Action to be written in alignment file is as foll
 | sound  | The sound to be played when the action is read by Karma Overload  |
 
 | Unique Value Name | Accepted value | Action using it | 
-| ------------- | ------------- | | ------------- |
+| ------------- | ------------- | ------------- |
 | interval  | How often the action should be read (In seconds). | PASSIVE |
