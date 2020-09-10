@@ -1,6 +1,7 @@
 A Karma Action is a player driven action which will lead to changes to their Karma Score (And subsequently, their Karma Alignment).
 In Karma Overload 1.0.0, there is 17 Karma Actions that are available. 
-These are case sensitive, if you don't type them like they are written in the table you may encounter issues.
+
+**These are case sensitive, if you don't type them like they are written in the table you may encounter issues!**
 
 
 | Karma Action  | Accepted Values |
@@ -42,8 +43,16 @@ Here you can read what each Karma Action consists of:
 
 When adding a value to a Karma action, it should always follow this format: `<value name> = <value>.`
 When a Karma Action requires multiple values (Which most of them do), each value should be split with a `;`. 
-An example of a complete Karma Action to be written in alignment file is as follows: `PASSIVE: chance = 1.0; 
+An example of a complete Karma Action to be written in alignment file is as follows: `PASSIVE: chance = 1.0; amount = 1.0; interval = 180;`
 
-| Karma Action  | Accepted Values |
+**These are also case sensitive, type them exactly like they are written in the table below to avoid issues!**
+
+| Value name  | Accepted value |
 | ------------- | ------------- |
-| Passive  | Chance, amount, interval, permission, sound  |
+| chance  | The decimal probability for the action to be read by Karma Overload  |
+| amount  | The amount of Karma to be gained/lost from performing this action  |
+| permission  | The permission required for the action to be read by Karma Overload  |
+| sound  | The sound to be played when the action is read by Karma Overload  |
+| Unique Value Name | Accepted value (and its use) |
+| ------------- | ------------- |
+| interval  | How often the action should be read (In seconds). Used in PASSIVE  |
