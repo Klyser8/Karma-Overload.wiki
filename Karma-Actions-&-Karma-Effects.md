@@ -1,3 +1,5 @@
+## Karma Actions
+
 A Karma Action is a player driven action which will lead to changes to their Karma Score (And subsequently, their Karma Alignment).
 In Karma Overload 1.0.0, there is 17 Karma Actions that are available. 
 
