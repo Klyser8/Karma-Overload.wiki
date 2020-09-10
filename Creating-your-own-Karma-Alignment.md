@@ -54,3 +54,19 @@ Here you can read what each YAML key is used for:
 - **Karma Loss Repeat Multiplier**: The amount to multiply lost Karma if it is of the same source as the previous Karma losses have been.
 - **Karma Limit-Amount**: How much a player of this alignment can gain/lose within a length of time (Specified in the config.yml)
 
+<details>
+  <summary>Example First Section</summary>
+
+```YAML
+Name: "Good"
+Color: "&2"
+Kill Penalty: -10.0
+Thresholds:
+  Low: 10000
+  High: 19999
+Karma Gain Repeat Multiplier: 1.0
+Karma Loss Repeat Multiplier: 2.0
+Karma Limit:
+  Amount: 500.0
+```
+</details>
