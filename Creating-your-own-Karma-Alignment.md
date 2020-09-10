@@ -107,3 +107,27 @@ Effects:
   LOOT_GENERATION: chance = 0.5; mult = 1.25; permission = karma.effect.loot; sound = block.note_block.bell(1.0, 1.0)
 ```
 </details>
+
+## Finished Alignment file
+
+```YAML
+Name: "Good"
+Color: "&2"
+Kill Penalty: -10.0
+Thresholds:
+  Low: 10000
+  High: 19999
+Karma Gain Repeat Multiplier: 1.0
+Karma Loss Repeat Multiplier: 2.0
+Karma Limit:
+  Amount: 500.0
+
+Actions:
+  PASSIVE: chance = 1.0; amount = 5.0; interval = 600; permission = karma.action.passive
+  PLAYER_HITTING: chance = 1.0; amount = -2.0; permission = karma.action.hitting.player
+  TRADING: chance = 1.0; amount = 3.0; permission = karma.action.trading
+
+Effects:
+  EXP_MULTIPLIER: chance = 1.0; mult = 1.1; permission = karma.effect.exp_mult; sound = entity.experience_orb.pickup(1.0, 2.0)
+  LOOT_GENERATION: chance = 0.5; mult = 1.25; permission = karma.effect.loot; sound = block.note_block.bell(1.0, 1.0)
+```
