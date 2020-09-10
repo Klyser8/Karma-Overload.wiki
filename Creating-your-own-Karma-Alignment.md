@@ -108,6 +108,11 @@ Effects:
 ```
 </details>
 
+## Karma Alignment Commands
+
+This is the section in an alignment file which's purpose is to define what commands should be ran once a player reaches this alignment.
+The commands will be ran by the console, and support a **_%player%_** placeholder.
+
 ## Finished Alignment file
 
 ```YAML
