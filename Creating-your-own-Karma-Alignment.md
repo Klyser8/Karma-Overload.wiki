@@ -48,10 +48,10 @@ Here you can read what each YAML key is used for:
 - **Name**: Defines the alignment's name
 - **Color**: Defines the alignment's color
 - **Kill Penalty**: Defines how much Karma a player will gain/loser upon killing someone of this alignment
-- **Thresholds-Low**: The lowest a player's Karma should be to gain this alignment.
-- **Thresholds-High**: The highest a player's Karma needs should be to gain this alignment
-- **Karma Gain Repeat Multiplier**: The amount to multiply gained Karma if it is of the same source as the previous Karma gains have been.
-- **Karma Loss Repeat Multiplier**: The amount to multiply lost Karma if it is of the same source as the previous Karma losses have been.
+- **Thresholds-Low**: The lowest a player's Karma should be to retain this alignment.
+- **Thresholds-High**: The highest a player's Karma needs should be to retain this alignment
+- **Karma Gain Repeat Multiplier**: The amount to multiply gained Karma by if it is of the same source as the previous Karma gains have been.
+- **Karma Loss Repeat Multiplier**: The amount to multiply lost Karma by if it is of the same source as the previous Karma losses have been.
 - **Karma Limit-Amount**: How much a player of this alignment can gain/lose within a length of time (Specified in the config.yml)
 
 <details>
