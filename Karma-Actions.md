@@ -54,6 +54,8 @@ An example of a complete Karma Action to be written in alignment file is as foll
 | permission  | The permission required for the action to be triggered  |
 | sound  | The sound to play when the action is triggered  |
 
+Some Karma Actions use values that are unique and used just for that action specifically. Here's a table displaying all of them (Case sensitive)
+
 | Unique Value Name | Accepted value | Action using it | 
 | ------------- | ------------- | ------------- |
 | interval  | How often the action should triggered (In seconds) | PASSIVE |
