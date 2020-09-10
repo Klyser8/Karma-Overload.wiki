@@ -50,8 +50,8 @@ Here you can read what each YAML key is used for:
 - **Kill Penalty**: Defines how much Karma a player will gain/loser upon killing someone of this alignment
 - **Thresholds-Low**: The lowest a player's Karma should be to retain this alignment.
 - **Thresholds-High**: The highest a player's Karma needs should be to retain this alignment
-- **Karma Gain Repeat Multiplier**: The amount to multiply gained Karma by if it is of the same source as the previous Karma gains have been.
-- **Karma Loss Repeat Multiplier**: The amount to multiply lost Karma by if it is of the same source as the previous Karma losses have been.
+- **Karma Gain Repeat Multiplier**: The amount to multiply to be gained Karma by if it is of the same source as the previous Karma gains have been.
+- **Karma Loss Repeat Multiplier**: The amount to multiply to be lost Karma by if it is of the same source as the previous Karma losses have been.
 - **Karma Limit-Amount**: How much a player of this alignment can gain/lose within a length of time (Specified in the config.yml)
 
 <details>
@@ -124,7 +124,7 @@ Commands:
   - "<command>"
   [...]
 ```
-<details>
+</details>
 
 It's important for the commands to be in between quotation marks, and preceded by a dash (-) symbol.
 
@@ -136,7 +136,7 @@ Commands:
   - "say %player% is good"
   - "effect give %player% regeneration 30 2"
 ```
-<details>
+</details>
 
 ## Finished Alignment file
 
