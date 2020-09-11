@@ -57,8 +57,8 @@ Values which have an asterisk (*) next to their name require further reading, wh
 | chance  | The decimal probability for the action to be triggered  |
 | amount  | The amount of Karma to be gained/lost from performing this action  |
 | permission  | The permission required for the action to be triggered  |
-| sound*  | The sound to play when the action is triggered  |
-| List of Materials, each with <values>*  | A list of materials with a set of values each |
+| sound *  | The sound to play when the action is triggered  |
+| List of Materials, each with [values] *  | A list of materials with a set of values each |
 
 Some Karma Actions use values that are unique and used just for that action specifically. Here's a table displaying all of them (Case sensitive)
 
@@ -66,8 +66,8 @@ Some Karma Actions use values that are unique and used just for that action spec
 | ------------- | ------------- | ------------- |
 | interval  | How often the action should triggered (In seconds) | PASSIVE |
 | babiesEnabled  | Whether feeding babies will trigger the FEEDING action - must be true/false | FEEDING |
-| List of words, each with <values>*  | A list of words which will trigger the action, each with a set of values | MESSAGING |
-| Advancement Location*  | The location which the advancements can be found in Minecraft | ADVANCEMENT |
+| List of words, each with [values] *  | A list of words which will trigger the action, each with a set of values | MESSAGING |
+| Advancement Location *  | The location which the advancements can be found in Minecraft | ADVANCEMENT |
 
 
 ## Karma Effects
