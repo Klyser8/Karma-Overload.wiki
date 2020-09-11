@@ -75,7 +75,7 @@ Some Karma Actions use values that are unique and used just for that action spec
 
 These are values which require a more thorough explanation.
 - Sound: Sounds follow the following format `sound = sound.name([volume],[pitch])`. The `sound.name` is the name of the sound which can be played with the /playsound command. Example: `sound = entity.lightning.strike(1.0, 2.0)`
-- List of Materials: Requires one or multiple entries of materials. These follow this format: `- [Material]{[values]}. A list of all usable materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Example: `- GOLDEN_CARROT{chance = 0.5; amount = 1.0; permission = karma.food.golden_carrot}
+- List of Materials: Requires one or multiple entries of materials. These follow this format: `- [Material]{[values]}`. A list of all usable materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Example: `- GOLDEN_CARROT{chance = 0.5; amount = 1.0; permission = karma.food.golden_carrot}`
 
 
 ## Karma Effects
