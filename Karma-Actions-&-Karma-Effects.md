@@ -22,7 +22,7 @@ In Karma Overload 1.0.0, there is 17 Karma Actions that are available.
 | EATING  | List of Materials, each with: chance, amount, permission, sound  |
 | BLOCK_PLACING  | List of Materials, each with: chance, amount, permission, sound  |
 | BLOCK_BREAKING  | List of Materials, each with: chance, amount, permission, sound  |
-| MESSAGING  | List of Materials, each with: chance, amount, permission, sound  |
+| MESSAGING  | List of words, each with: chance, amount, permission, sound  |
 | ADVANCEMENT  | Advancement location, chance, amount, permission, sound  |
 
 Here you can read what each Karma Action consists of:
@@ -48,6 +48,7 @@ Here you can read what each Karma Action consists of:
 When adding a value to a Karma action, it should always follow this format: `<value name> = <value>.`
 When a Karma Action requires multiple values (Which most of them do), each value should be split with a `;`. 
 An example of a complete Karma Action to be written in alignment file is as follows: `PASSIVE: chance = 1.0; amount = 1.0; interval = 180;`
+Values which have an asterisk (*) next to their name require further reading, which can be found at the bottom of this page.
 
 **These are also case sensitive, type them exactly like they are written in the table below to avoid issues!**
 
@@ -56,14 +57,17 @@ An example of a complete Karma Action to be written in alignment file is as foll
 | chance  | The decimal probability for the action to be triggered  |
 | amount  | The amount of Karma to be gained/lost from performing this action  |
 | permission  | The permission required for the action to be triggered  |
-| sound  | The sound to play when the action is triggered  |
+| sound*  | The sound to play when the action is triggered  |
+| List of Materials, each with <values>*  | A list of materials with a set of values each |
 
 Some Karma Actions use values that are unique and used just for that action specifically. Here's a table displaying all of them (Case sensitive)
 
 | Unique Value Name | Accepted value | Action using it | 
 | ------------- | ------------- | ------------- |
 | interval  | How often the action should triggered (In seconds) | PASSIVE |
-| babiesEnabled  | Whether feeding babies will trigger the FEEDING action | FEEDING |
+| babiesEnabled  | Whether feeding babies will trigger the FEEDING action - must be true/false | FEEDING |
+| List of words, each with <values>*  | A list of words which will trigger the action, each with a set of values | MESSAGING |
+| Advancement Location*  | The location which the advancements can be found in Minecraft | ADVANCEMENT |
 
 
 ## Karma Effects
