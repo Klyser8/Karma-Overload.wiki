@@ -74,10 +74,10 @@ Some Karma Actions use values that are unique and used just for that action spec
 ### Special Values
 
 These are values which require a more thorough explanation.
-- Sound: Sounds follow the following format `sound = sound.name([volume],[pitch])`. The `sound.name` is the name of the sound which can be played with the /playsound command. Example: `sound = entity.lightning.strike(1.0, 2.0)`
-- List of Materials: Requires one or multiple entries of materials. These follow this format: `- [Material]{[values]}`. A list of all usable materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Example: `- GOLDEN_CARROT{chance = 0.5; amount = 1.0; permission = karma.food.golden_carrot}`
-- List of Words: Requires one or multiple entries of word(s). These follow this format: `- [word(s)]{[values]}`. The word(s) is not case sensitive, and supports spaces. Example: `- silly{chance = 1.0; amount = -1.0; sound = block.note_block.bass(1.0, 1.5)}`
-- List of Advancement IDs: Requires one or multiple entries of advancement id(s). These can be found [here](https://www.digminecraft.com/lists/advancements_pc.php), and follow this format: `- minecraft:adventure/adventuring_time{chance = 1.0; amount = 10.0;}`
+- **Sound**: Sounds follow the following format `sound = sound.name([volume],[pitch])`. The `sound.name` is the name of the sound which can be played with the /playsound command. Example: `sound = entity.lightning.strike(1.0, 2.0)`
+- **List of Materials**: Requires one or multiple entries of materials. These follow this format: `- [Material]{[values]}`. A list of all usable materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Example: `- GOLDEN_CARROT{chance = 0.5; amount = 1.0; permission = karma.food.golden_carrot}`
+- **List of Words**: Requires one or multiple entries of word(s). These follow this format: `- [word(s)]{[values]}`. The word(s) is not case sensitive, and supports spaces. Example: `- silly{chance = 1.0; amount = -1.0; sound = block.note_block.bass(1.0, 1.5)}`
+- **List of Advancement IDs**: Requires one or multiple entries of advancement id(s). These can be found [here](https://www.digminecraft.com/lists/advancements_pc.php), and follow this format: `- minecraft:adventure/adventuring_time{chance = 1.0; amount = 10.0;}`
 
 ## Karma Effects
 
@@ -102,3 +102,17 @@ Here you can read what each Karma Effect consists of:
 - **Mob Anger**: Creates a chance of angering nearby mobs when passing by them.
 - **Mineral Regeneration**: Creates a chance for ores to 'respawn' after a delay, being able to be mined again. This works only with non-smeltable ores and with a pickaxe without silk touch.
 - **Mineral Fail**: Creates a chance for ores to drop cobblestone/netherrack instead of their usual drops when mined.
+
+***
+
+Karma Effects follow the same rules about values as Karma Actions do.
+
+**Values are case sensitive, type them exactly like they are written in the table below to avoid issues!**
+
+| Value name  | Accepted value |
+| ------------- | ------------- |
+| chance  | The decimal probability for the action to be triggered  |
+| mult/gainMult/lossMult  | A decimal number which indicates the multiplier to be applied (Depending on context)  |
+| permission  | The permission required for the effect to take place  |
+| sound/prepareSound/strikeSound/breakSound/appearSound  | The sound to play when the effect takes place  |
+| List of Materials, each with [values]  | A list of materials with a set of values each |
