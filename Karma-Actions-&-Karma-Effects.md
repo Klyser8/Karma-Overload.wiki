@@ -43,6 +43,8 @@ Here you can read what each Karma Action consists of:
 - **Messaging**: The player gains/loses Karma by sending a message containing specific words
 - **Advancement**: The player gains/loses Karma by completing advancements
 
+***
+
 When adding a value to a Karma action, it should always follow this format: `<value name> = <value>.`
 When a Karma Action requires multiple values (Which most of them do), each value should be split with a `;`. 
 An example of a complete Karma Action to be written in alignment file is as follows: `PASSIVE: chance = 1.0; amount = 1.0; interval = 180;`
