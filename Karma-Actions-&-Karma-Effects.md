@@ -65,4 +65,14 @@ Some Karma Actions use values that are unique and used just for that action spec
 
 ## Karma Effects
 
+Karma Effects are events which take place at specific times, depending on a player's alignment. There is 7 effects as of Karma Overload 1.0.0
 
+| Karma Effect  | Accepted Values |
+| ------------- | ------------- |
+| EXP_MULTIPLIER | Chance, mult, permission, sound  |
+| KARMA_MULTIPLIER | Chance, gainMult, lossMult, permission, sound  |
+| LOOT_GENERATION | Chance, mult, permission, sound  |
+| LIGHTNING | Chance, permission, prepareSound, strikeSound  |
+| MOB_ANGER | Chance, radius, permission, sound  |
+| MINERAL_REGEN | List of Materials, each with: chance, permission, breakSound, appearSound  |
+| MINERAL_FAIL | List of Materials, each with: chance, permission, sound  |
