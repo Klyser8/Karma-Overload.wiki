@@ -1,6 +1,6 @@
 ## Karma Actions
 
-A Karma Action is a player driven action which will lead to changes to their Karma Score (And subsequently, their Karma Alignment).
+A Karma Action is a player driven action which will lead to changes to their Karma Score (and subsequently, their Karma Alignment).
 In Karma Overload 1.0.0, there is 17 Karma Actions that are available. 
 
 **These are case sensitive, if you don't type them like they are written in the table you may encounter issues!**
@@ -26,9 +26,9 @@ In Karma Overload 1.0.0, there is 17 Karma Actions that are available.
 | ADVANCEMENT  | Advancement location, chance, amount, permission, sound  |
 
 Here you can read what each Karma Action consists of:
-- **Passive**: The player gains/loses Karma just by playing in the server 
-- **Friendly Mob Killing**: The player gains/loses Karma by killing friendly mobs (Wolves, horses, etc.)
-- **Passive Mob Killing**: The player gains/loses Karma by killing passive mobs (Pigs, Sheep, etc.)
+- **Passive**: The player gains/loses Karma just by being in the server 
+- **Friendly Mob Killing**: The player gains/loses Karma by killing friendly mobs (wolves, horses, etc.)
+- **Passive Mob Killing**: The player gains/loses Karma by killing passive mobs (pigs, sheep, etc.)
 - **Hostile Mob Killing**: The player gains/loses Karma by killing hostile mobs (Zombies, Skeletons, etc.)
 - **Player Hitting**: The player gains/loses Karma by hitting players
 - **Friendly Mob Hitting**: The player gains/loses Karma by hitting friendly mobs
@@ -36,7 +36,7 @@ Here you can read what each Karma Action consists of:
 - **Bartering**: The player gains/loses Karma by bartering with Piglins (1.16+)
 - **Taming**: The player gains/loses Karma by taming mobs
 - **Feeding**: The player gains/loses Karma by feeding mobs
-- **Server Voting**: The player gains/loses Karma by voting the server (Requires NuVotifier)
+- **Server Voting**: The player gains/loses Karma by voting the server (requires NuVotifier)
 - **Eating**: The player gains/loses Karma by eating a food
 - **Block Placing**: The player gains/loses Karma by placing a block
 - **Block Breaking**: The player gains/loses Karma by breaking a block
@@ -46,7 +46,7 @@ Here you can read what each Karma Action consists of:
 ***
 
 When adding a value to a Karma action, it should always follow this format: `<value name> = <value>.`
-When a Karma Action requires multiple values (Which most of them do), each value should be split with a `;`. 
+When a Karma Action requires multiple values (which most of them do), each value should be split with a `;`. 
 An example of a complete Karma Action to be written in alignment file is as follows: `PASSIVE: chance = 1.0; amount = 1.0; interval = 180;`
 
 Values which have an asterisk (*) next to their name require further reading, which can be found at the bottom of this page.
