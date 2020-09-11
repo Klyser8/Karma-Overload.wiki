@@ -48,6 +48,7 @@ Here you can read what each Karma Action consists of:
 When adding a value to a Karma action, it should always follow this format: `<value name> = <value>.`
 When a Karma Action requires multiple values (Which most of them do), each value should be split with a `;`. 
 An example of a complete Karma Action to be written in alignment file is as follows: `PASSIVE: chance = 1.0; amount = 1.0; interval = 180;`
+
 Values which have an asterisk (*) next to their name require further reading, which can be found at the bottom of this page.
 
 **These are also case sensitive, type them exactly like they are written in the table below to avoid issues!**
@@ -68,6 +69,13 @@ Some Karma Actions use values that are unique and used just for that action spec
 | babiesEnabled  | Whether feeding babies will trigger the FEEDING action - must be true/false | FEEDING |
 | List of words, each with [values] *  | A list of words which will trigger the action, each with a set of values | MESSAGING |
 | Advancement Location *  | The location which the advancements can be found in Minecraft | ADVANCEMENT |
+
+
+### Special Values
+
+These are values which require a more thorough explanation.
+- Sound: Sounds follow the following format `sound = sound.name([volume],[pitch])`. The `sound.name` is the name of the sound which can be played with the /playsound command. Example: `sound = entity.lightning.strike(1.0, 2.0)`
+- List of Materials: Requires one or multiple entries of materials. These follow this format: `- [Material]{[values]}. A list of all usable materials can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Example: `- GOLDEN_CARROT{chance = 0.5; amount = 1.0; permission = karma.food.golden_carrot}
 
 
 ## Karma Effects
