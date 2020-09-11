@@ -65,6 +65,7 @@ Some Karma Actions use values that are unique and used just for that action spec
 | interval  | How often the action should triggered (In seconds) | PASSIVE |
 | babiesEnabled  | Whether feeding babies will trigger the FEEDING action | FEEDING |
 
+
 ## Karma Effects
 
 Karma Effects are events which take place at specific times, depending on a player's alignment. There is 7 effects as of Karma Overload 1.0.0
@@ -78,3 +79,13 @@ Karma Effects are events which take place at specific times, depending on a play
 | MOB_ANGER | Chance, radius, permission, sound  |
 | MINERAL_REGEN | List of Materials, each with: chance, permission, breakSound, appearSound  |
 | MINERAL_FAIL | List of Materials, each with: chance, permission, sound  |
+
+Here you can read what each Karma Effect consists of:
+
+**Experience Multiplier**: Experience gained will be multiplied by a specified amount.
+**Karma Multiplier**: Karma gained/lost will be multiplied by a specified amount.
+**Loot Generation**: Multiplies loot contents by a specified amount.
+**Lightning**: Creates a chance to be struck by lightning during a thunderstorm.
+**Mob Anger**: Creates a chance of angering nearby mobs when passing by them.
+**Mineral Regeneration**: Creates a chance for ores to 'respawn' after a delay, being able to be mined again. This works only with non-smeltable ores and with a pickaxe without silk touch.
+**Mineral Fail**: Creates a chance for ores to drop cobblestone/netherrack instead of their usual drops when mined.
