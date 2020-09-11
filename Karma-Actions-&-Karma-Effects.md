@@ -82,10 +82,10 @@ Karma Effects are events which take place at specific times, depending on a play
 
 Here you can read what each Karma Effect consists of:
 
-**Experience Multiplier**: Experience gained will be multiplied by a specified amount.
-**Karma Multiplier**: Karma gained/lost will be multiplied by a specified amount.
-**Loot Generation**: Multiplies loot contents by a specified amount.
-**Lightning**: Creates a chance to be struck by lightning during a thunderstorm.
-**Mob Anger**: Creates a chance of angering nearby mobs when passing by them.
-**Mineral Regeneration**: Creates a chance for ores to 'respawn' after a delay, being able to be mined again. This works only with non-smeltable ores and with a pickaxe without silk touch.
-**Mineral Fail**: Creates a chance for ores to drop cobblestone/netherrack instead of their usual drops when mined.
+- **Experience Multiplier**: Experience gained will be multiplied by a specified amount.
+- **Karma Multiplier**: Karma gained/lost will be multiplied by a specified amount.
+- **Loot Generation**: Multiplies loot contents by a specified amount.
+- **Lightning**: Creates a chance to be struck by lightning during a thunderstorm.
+- **Mob Anger**: Creates a chance of angering nearby mobs when passing by them.
+- **Mineral Regeneration**: Creates a chance for ores to 'respawn' after a delay, being able to be mined again. This works only with non-smeltable ores and with a pickaxe without silk touch.
+- **Mineral Fail**: Creates a chance for ores to drop cobblestone/netherrack instead of their usual drops when mined.
