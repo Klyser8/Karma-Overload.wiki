@@ -1,3 +1,0 @@
-Hey
-You
-naaa
