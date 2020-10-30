@@ -1,7 +1,9 @@
 # Karma Overload Expansion
 
 Karma Overload supports Placeholder API via a [downloadable expansion](https://api.extendedclip.com/media/Karma-Overload-expansion-1.0.0_ZaY2PAU.jar) similarly to Karma.
-The placeholders are not case sensitive
+The placeholders are not case sensitive.
+
+The placeholder can be downloaded by running the command **/ecloud download Karma Overload Expansion**.
 
 Below is a table displaying the available placeholders, and their purpose.
 
